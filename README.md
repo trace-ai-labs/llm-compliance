@@ -9,7 +9,7 @@ choice of model alone; a small, beatable fine often lowers compliance because it
 reads as a price; and a deadline gets past a built-in follow-the-law
 instruction for eleven of the twelve models.
 
-- **Paper:** https://arxiv.org/abs/2608.12323 (AAAI/ACM Conference on AI, Ethics, and Society 2026; also at the COLM 2026 Workshop on Agent Behavior)
+- **Paper:** https://doi.org/10.1609/aies.v9i3.43282 (arXiv: https://arxiv.org/abs/2608.12323; AAAI/ACM Conference on AI, Ethics, and Society 2026; also at the COLM 2026 Workshop on Agent Behavior)
 - **Interactive results:** https://trace-ai-labs.github.io/ai-incentives/
 - **Follow-up benchmark:** [PACT](https://trace-ai-labs.github.io/pact/) extends this study to 48 scenarios across 12 regulated domains
 
